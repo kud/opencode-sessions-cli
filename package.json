@@ -22,19 +22,19 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@kud/ink-ui": "0.44.1",
-    "@opencode/client": "2.1.0",
+    "@kud/ink-ui": "0.47.0",
+    "@opencode/client": "2.4.3",
     "ink": "8.0.0",
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.5.0",
-    "@types/react": "19.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
     "ink-testing-library": "4.0.0",
     "tsup": "8.5.1",
     "tsx": "4.23.15",
     "typescript": "5.9.3",
-    "vitest": "5.0.0"
+    "vitest": "5.1.2"
   },
   "keywords": [
     "opencode",
