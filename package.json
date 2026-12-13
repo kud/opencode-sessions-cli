@@ -23,12 +23,12 @@
   },
   "dependencies": {
     "@kud/ink-ui": "0.47.0",
-    "@opencode/client": "2.4.3",
+    "@opencode/client": "2.5.1",
     "ink": "8.0.0",
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "ink-testing-library": "4.0.0",
     "tsup": "9.0.0",
