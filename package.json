@@ -22,17 +22,17 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@kud/ink-ui": "0.47.0",
-    "@opencode/client": "2.5.1",
+    "@kud/ink-ui": "0.48.0",
+    "@opencode/client": "2.6.2",
     "ink": "8.0.0",
     "react": "19.3.1"
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "ink-testing-library": "4.0.0",
     "tsup": "9.0.0",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
